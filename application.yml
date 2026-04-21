@@ -1,6 +1,6 @@
-spring:
-  application:
-    name: ConfigServer
+# spring:
+#   application:
+#     name: ConfigServer
 
 eureka:
   instance:
